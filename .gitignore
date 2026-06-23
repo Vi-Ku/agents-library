@@ -1,0 +1,13 @@
+# Files that should never be committed
+.DS_Store
+*.swp
+*.tmp
+*.bak
+*~
+.idea/
+.vscode/
+
+# Local overrides
+.local/
+.env
+.env.*
